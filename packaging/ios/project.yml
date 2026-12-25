@@ -82,10 +82,6 @@ targets:
     sources:
       - path: GameShell
       - path: Assets.xcassets
-    # The launcher, copied into Frameworks/ and signed with the game.
-    dependencies:
-      - target: HorizonLauncherKit
-        embed: true
     preBuildScripts:
       - name: Build the game with Cargo
         shell: /bin/bash
